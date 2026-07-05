@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JavaScript Interactive Website | Amey Kadam</title>
+
+<meta name="description" content="Interactive website with Image Slider, Weather App and Todo List using HTML, CSS and JavaScript.">
+<meta name="keywords" content="HTML, CSS, JavaScript, Portfolio, Weather App, Todo App">
+<meta name="author" content="Amey Kadam">
+
+<meta property="og:title" content="JavaScript Interactive Website">
+<meta property="og:description" content="Image Slider, Weather App and Todo List">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>JavaScript Interactive Website</h1>
+
+<button id="themeBtn">🌙 Dark Mode</button>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#slider">Slider</a></li>
+<li><a href="#apps">Mini Apps</a></li>
+</ul>
+</nav>
+
+</header>
+
+<main>
+
+<section id="home" class="hero">
+
+<h2>Welcome</h2>
+
+<p>
+This website contains an Image Slider,
+Weather App and Todo List App using JavaScript.
+</p>
+
+</section>
+
+<section id="slider">
+
+<h2>Image Slider</h2>
+
+<div class="slider">
+
+<button id="prev">❮</button>
+
+<img
+id="slide"
+src="images/slide1.jpg"
+alt="Slider Image"
+loading="lazy">
+
+<button id="next">❯</button>
+
+</div>
+
+</section>
+
+<section id="apps">
+
+<h2>Mini Applications</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🌦 Weather App</h3>
+
+<p>Search weather using OpenWeatherMap API.</p>
+
+<a href="weather.html">
+<button>Open Weather App</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>📝 Todo App</h3>
+
+<p>Manage daily tasks using Local Storage.</p>
+
+<a href="todo.html">
+<button>Open Todo App</button>
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>&copy; 2026 Amey Kadam | All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
